@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\4-11-2025\\14_1-convolution_global.cu||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:4-11-2025\\14_1-convolution_global.cu||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{1D04D5FE-D585-9FC5-AE2E-67CAD5196487}|4-11-2025\\4-11-2025.vcxproj|C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\4-11-2025\\20-11-2025\\16-max_neighbor.cu||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1D04D5FE-D585-9FC5-AE2E-67CAD5196487}|4-11-2025\\4-11-2025.vcxproj|solutionrelative:4-11-2025\\20-11-2025\\16-max_neighbor.cu||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D04D5FE-D585-9FC5-AE2E-67CAD5196487}|4-11-2025\\4-11-2025.vcxproj|C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\4-11-2025\\20-11-2025\\15-hello_block.cu||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1D04D5FE-D585-9FC5-AE2E-67CAD5196487}|4-11-2025\\4-11-2025.vcxproj|solutionrelative:4-11-2025\\20-11-2025\\15-hello_block.cu||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +23,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "14_1-convolution_global.cu",
-              "DocumentMoniker": "C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\4-11-2025\\14_1-convolution_global.cu",
-              "RelativeDocumentMoniker": "4-11-2025\\14_1-convolution_global.cu",
-              "ToolTip": "C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\4-11-2025\\14_1-convolution_global.cu",
-              "RelativeToolTip": "4-11-2025\\14_1-convolution_global.cu",
-              "ViewState": "AgIAABoAAAAAAAAAAAAAACcAAAAGAAAAAAAAAA==",
+              "Title": "16-max_neighbor.cu",
+              "DocumentMoniker": "C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\4-11-2025\\20-11-2025\\16-max_neighbor.cu",
+              "RelativeDocumentMoniker": "4-11-2025\\20-11-2025\\16-max_neighbor.cu",
+              "ToolTip": "C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\4-11-2025\\20-11-2025\\16-max_neighbor.cu",
+              "RelativeToolTip": "4-11-2025\\20-11-2025\\16-max_neighbor.cu",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAABWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-11-18T11:30:40.485Z",
+              "WhenOpened": "2025-11-20T13:58:14.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "15-hello_block.cu",
+              "DocumentMoniker": "C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\4-11-2025\\20-11-2025\\15-hello_block.cu",
+              "RelativeDocumentMoniker": "4-11-2025\\20-11-2025\\15-hello_block.cu",
+              "ToolTip": "C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\4-11-2025\\20-11-2025\\15-hello_block.cu",
+              "RelativeToolTip": "4-11-2025\\20-11-2025\\15-hello_block.cu",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-20T13:36:07.306Z",
               "EditorCaption": ""
             }
           ]

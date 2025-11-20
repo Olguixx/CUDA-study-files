@@ -1,21 +1,19 @@
-﻿  Skipping CUDA source file 1-square64i.cu (excluded from build).
-  Compiling CUDA source file 8-vectoraddition.cu...
-  Skipping CUDA source file 3-scalaraddi.cu (excluded from build).
-  Skipping CUDA source file 7-square.cu (excluded from build).
-  Skipping CUDA source file 4-square64.cu (excluded from build).
-  Skipping CUDA source file kernel.cu (excluded from build).
-  Skipping CUDA source file 6-scalaradd.cu (excluded from build).
-  Skipping CUDA source file 2-vectoradd128i.cu (excluded from build).
+﻿C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: El directorio intermedio (x64\Debug\) contiene archivos compartidos de otro proyecto (4-11-2025.vcxproj). Esto puede dar lugar a un comportamiento incorrecto de limpieza y recompilación.
+  Compiling CUDA source file 20-11-2025\15-hello_block.cu...
+  Skipping CUDA source file Anterior\1-square64i.cu (excluded from build).
+  Skipping CUDA source file Anterior\2-vectoradd128i.cu (excluded from build).
+  Skipping CUDA source file Anterior\8-vectoraddition.cu (excluded from build).
+  Skipping CUDA source file Anterior\7-square.cu (excluded from build).
+  Skipping CUDA source file Anterior\3-scalaraddi.cu (excluded from build).
+  Skipping CUDA source file Anterior\6-scalaradd.cu (excluded from build).
+  Skipping CUDA source file Anterior\9-vectoraddition_elapsedtime.cu (excluded from build).
+  Skipping CUDA source file Anterior\5-vectoradd128.cu (excluded from build).
+  Skipping CUDA source file Anterior\4-square64.cu (excluded from build).
   
-  C:\4-11-2025\4-11-2025>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\bin\nvcc.exe" -gencode=arch=compute_52,code=\"sm_52,compute_52\" --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64" -x cu   -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\include"  -G   --keep-dir x64\Debug  -maxrregcount=0    --machine 64 --compile -cudart static  -g  -DWIN32 -DWIN64 -D_DEBUG -D_CONSOLE -D_MBCS -Xcompiler "/EHsc /W3 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/Fdx64\Debug\vc143.pdb" -o C:\4-11-2025\4-11-2025\x64\Debug\8-vectoraddition.cu.obj "C:\4-11-2025\4-11-2025\8-vectoraddition.cu" 
+  C:\Users\o.dellano.2023\source\repos\Arquivos cuberos\4-11-2025>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\bin\nvcc.exe" -gencode=arch=compute_52,code=\"sm_52,compute_52\" --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64" -x cu   -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\include"  -G   --keep-dir x64\Debug  -maxrregcount=0    --machine 64 --compile -cudart static  -g  -DWIN32 -DWIN64 -D_DEBUG -D_CONSOLE -D_MBCS -Xcompiler "/EHsc /W3 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/Fdx64\Debug\vc143.pdb" -o "C:\Users\o.dellano.2023\source\repos\Arquivos cuberos\4-11-2025\x64\Debug\15-hello_block.cu.obj" "C:\Users\o.dellano.2023\source\repos\Arquivos cuberos\4-11-2025\20-11-2025\15-hello_block.cu" 
 CUDACOMPILE : nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
-  8-vectoraddition.cu
-  tmpxft_00005ed0_00000000-7_8-vectoraddition.cudafe1.cpp
-C:\4-11-2025\4-11-2025\8-vectoraddition.cu(28): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
-C:\4-11-2025\4-11-2025\8-vectoraddition.cu(29): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
-C:\4-11-2025\4-11-2025\8-vectoraddition.cu(49): warning C4244: 'inicializando': conversión de 'float' a 'size_t'; posible pérdida de datos
-C:\4-11-2025\4-11-2025\8-vectoraddition.cu(49): warning C4244: 'inicializando': conversión de 'float' a 'const size_t'; posible pérdida de datos
-C:\4-11-2025\4-11-2025\8-vectoraddition.cu(50): warning C4267: 'argumento': conversión de 'size_t' a 'unsigned int'; posible pérdida de datos
-C:\4-11-2025\4-11-2025\8-vectoraddition.cu(59): warning C4477: 'printf' : la cadena de formato '%d' requiere un argumento de tipo 'int', pero el argumento variádico 1 tiene el tipo 'size_t'
-  C:\4-11-2025\4-11-2025\8-vectoraddition.cu(59): note: considere el uso de ' %zd' en la cadena de formato
-  4-11-2025.vcxproj -> C:\4-11-2025\x64\Debug\4-11-2025.exe
+  15-hello_block.cu
+  tmpxft_0000472c_00000000-7_15-hello_block.cudafe1.cpp
+     Creando biblioteca C:\Users\o.dellano.2023\source\repos\Arquivos cuberos\x64\Debug\codeLabs CUDA.lib y objeto C:\Users\o.dellano.2023\source\repos\Arquivos cuberos\x64\Debug\codeLabs CUDA.exp
+LINK : warning LNK4098: la biblioteca predeterminada'LIBCMT' entra en conflicto con otras bibliotecas; use la biblioteca /NODEFAULTLIB:biblioteca
+  4-11-2025.vcxproj -> C:\Users\o.dellano.2023\source\repos\Arquivos cuberos\x64\Debug\codeLabs CUDA.exe

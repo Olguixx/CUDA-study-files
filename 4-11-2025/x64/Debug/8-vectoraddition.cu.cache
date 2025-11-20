@@ -1,4 +1,4 @@
-Identity=8-vectoraddition.cu
+Identity=Anterior\8-vectoraddition.cu
 AdditionalCompilerOptions=
 AdditionalCompilerOptions=
 AdditionalDependencies=
@@ -8,7 +8,7 @@ AdditionalOptions=
 AdditionalOptions=
 CodeGeneration=compute_52,sm_52
 CodeGeneration=compute_52,sm_52
-CompileOut=C:\4-11-2025\4-11-2025\x64\Debug\8-vectoraddition.cu.obj
+CompileOut=C:\Users\o.dellano.2023\source\repos\Arquivos cuberos\4-11-2025\x64\Debug\8-vectoraddition.cu.obj
 CudaRuntime=Static
 CudaToolkitCustomDir=
 DebugInformationFormat=ProgramDatabase

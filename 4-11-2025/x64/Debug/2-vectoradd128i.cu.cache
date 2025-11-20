@@ -1,4 +1,4 @@
-Identity=2-vectoradd128i.cu
+Identity=Anterior\2-vectoradd128i.cu
 AdditionalCompilerOptions=
 AdditionalCompilerOptions=
 AdditionalDependencies=
@@ -8,7 +8,7 @@ AdditionalOptions=
 AdditionalOptions=
 CodeGeneration=compute_52,sm_52
 CodeGeneration=compute_52,sm_52
-CompileOut=C:\4-11-2025\4-11-2025\x64\Debug\2-vectoradd128i.cu.obj
+CompileOut=C:\Users\o.dellano.2023\source\repos\Arquivos cuberos\4-11-2025\x64\Debug\2-vectoradd128i.cu.obj
 CudaRuntime=Static
 CudaToolkitCustomDir=
 DebugInformationFormat=ProgramDatabase

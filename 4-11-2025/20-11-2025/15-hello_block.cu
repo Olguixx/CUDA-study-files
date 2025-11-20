@@ -1,4 +1,9 @@
 #include <cstdio>
+#include <cuda_runtime.h>
+#include <device_launch_parameters.h>
+#include <stdio.h>
+#include <iostream>
+#include <ctime>
 
 __global__ void helloBlock() {
 	printf("Hello world! I'm a thread in block %d\n", blockIdx.x);

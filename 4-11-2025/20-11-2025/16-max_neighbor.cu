@@ -1,7 +1,12 @@
 #include <cuda_runtime.h>
 #include <cstdio>
 #include <cstdlib>
+#include <device_launch_parameters.h>
+#include <stdio.h>
+#include <iostream>
+#include <ctime>
 
+//Hilos del mismo bloque van a acceder a los mismos datos. Memoria compartida (shared)
 __global__ void maxNeighbor(float* out, float* in, const size_t N, const size_t neighbors) {
 
 
