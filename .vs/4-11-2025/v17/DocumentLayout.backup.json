@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "R:\\Documents\\Procesadores gr\u00E1ficos\\4-11-2025\\",
+  "WorkspaceRootPath": "C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|R:\\Documents\\Procesadores gr\u00E1ficos\\4-11-2025\\4-11-2025\\14_1-convolution_global.cu||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\4-11-2025\\14_1-convolution_global.cu||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:4-11-2025\\14_1-convolution_global.cu||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "14_1-convolution_global.cu",
-              "DocumentMoniker": "R:\\Documents\\Procesadores gr\u00E1ficos\\4-11-2025\\4-11-2025\\14_1-convolution_global.cu",
+              "DocumentMoniker": "C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\4-11-2025\\14_1-convolution_global.cu",
               "RelativeDocumentMoniker": "4-11-2025\\14_1-convolution_global.cu",
-              "ToolTip": "R:\\Documents\\Procesadores gr\u00E1ficos\\4-11-2025\\4-11-2025\\14_1-convolution_global.cu",
+              "ToolTip": "C:\\Users\\o.dellano.2023\\source\\repos\\Arquivos cuberos\\4-11-2025\\14_1-convolution_global.cu",
               "RelativeToolTip": "4-11-2025\\14_1-convolution_global.cu",
-              "ViewState": "AgIAABoAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACcAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2025-11-18T11:30:40.485Z",
               "EditorCaption": ""

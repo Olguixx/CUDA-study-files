@@ -37,7 +37,7 @@ void conv2DGPU(float* out, float* const in, int width, int height, const int pat
 
 }
 
-//TEST
+
 
 void conv2DCPU(float* out, float* in, int width, int height, int patternSize) {
 
