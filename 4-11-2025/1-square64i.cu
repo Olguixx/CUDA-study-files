@@ -1,6 +1,8 @@
 #include <cuda_runtime.h>
 #include <cstdio>
 
+
+//TEST 
 int main(int argc, char** argv) {
 
     const size_t ARRAY_SIZE = 64;
