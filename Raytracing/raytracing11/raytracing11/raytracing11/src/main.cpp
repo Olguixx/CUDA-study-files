@@ -9,8 +9,8 @@
 
 int main() {
 	int ns = 10;
-	int w = 512;
-	int h = 256;
+	int w = 1024;
+	int h = 512;
 	
     size_t size = sizeof(char) * w * h * 3;
 	unsigned char* img = (unsigned char*) malloc(size);
@@ -35,6 +35,7 @@ int main() {
 	
 	for (int i = h - 1; i >= 0; i--) {
 		for (int j = 0; j < w; j++) {
+			printf("\rRendering: w x h: %d x %d (%d ns), %5.2f%%", w, h, ns, 100. * i / (h - 1));
 			Vec3 col(0, 0, 0);
 			for (int s = 0; s < ns; s++) {
 				float u = float(j + random()) / float(w);
@@ -50,7 +51,9 @@ int main() {
 			img[(i * w + j) * 3 + 0] = char(255 * col[2]);
 		}
 	}
-	writeBMP("img.bmp", img, w, h);
+	printf("\n");
+
+	writeBMP("img-10.bmp", img, w, h);
 	std::cout << "imagen creada" << std::endl;
 	free(img);
     return 0;
